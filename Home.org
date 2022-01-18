@@ -1,0 +1,35 @@
+Welcome to the Microsoft-Certified-Security-Compliance-and-Identity-Fundamentals wiki!
+Additional Info _`**https://www.microsoft.com/en-ww/security/business/identity-access-management/azure-ad-pricing?rtc=1&market=bd**`_
+
+
+* ### Azure AD editions ### 
+
+
+There are 4 editions available.
+
+**1. Azure Active Directory Free** - The free edition is included with subscriptions to Office 365, Azure, Dynamics 365, Intune, and Power Platform.
+
+**2. Office 365 Apps Free** - Azure Active Directory is included in subscriptions to Office 365 E1, E3, E5, F1, and F3.
+
+**3. Azure Active Directory Premium P1.** - It also supports advanced administration, such as dynamic groups, self-service group management, Microsoft Identity Manager (an on-premises identity and access management suite) and cloud write-back capabilities, which allow self-service password reset for your on-premises users.
+
+**4. Azure Active Directory Premium P2.** - P2 offers all the Premium P1 features, and Azure Active Directory Identity Protection to help provide risk-based Conditional Access to your apps and critical company data. P2 also gives you Privileged Identity Management to help discover, restrict, and monitor administrators and their access to resources, and to provide just-in-time access when needed.
+
+* Azure AD identity types
+
+4 Types:
+
+1. Users
+If you have several users with the same access needs, you can create a group. You use groups to give access permissions to all members of the group, instead of having to assign access rights individually.
+Azure AD business-to-business (B2B) collaboration, a feature within External Identities, includes the capability to add guest users. With B2B collaboration, an organization can securely share applications and services with guest users from another organization.
+2.  Service principal
+It is a security identity used by applications or services to access specific Azure resources. It can be considered as an identity for an application.
+3. Managed identity
+
+Managed identities are typically used to manage the credentials for authenticating a cloud application with an Azure service. For a complete list of services, refer to Azure Services that support managed identities.
+
+There are two types of managed identities: system-assigned and user-assigned.
+
+a. System-Assigned: When the resource is deleted, Azure automatically deletes the identity for you. By design, only that Azure resource can use this identity to request tokens from Azure AD.
+
+b. User-assigned: With user-assigned managed identities, the identity is managed separately from the resources that use it.
